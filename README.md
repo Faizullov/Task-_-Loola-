@@ -14,7 +14,7 @@
 
 Понадобятся Python 3.11 или новее, Git, Bash и сервер модели с поддержкой вызовов инструментов через Chat Completions.
 
-```sh
+```sh 
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
